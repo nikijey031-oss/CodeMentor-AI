@@ -1,6 +1,5 @@
 .env
-.venv/
 __pycache__/
-*.pyc
 chat_history.json
 usage_stats.json
+.streamlit/secrets.toml
