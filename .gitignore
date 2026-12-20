@@ -1,5 +1,22 @@
+# Environment variables and API keys
 .env
+.env.*
+
+# Python
 __pycache__/
+*.py[cod]
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Application data
 chat_history.json
 usage_stats.json
-.streamlit/secrets.toml
+
+# Virtual environment
+venv/
+.venv/
+
+# IDE
+.vscode/
+codementor.db
